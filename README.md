@@ -67,7 +67,7 @@ The benchmark scripts add `..` to `sys.path` so `cosmos_inference` and
 This repo uses **Git LFS** for large files (checkpoints and image data), so make sure it’s installed before cloning:
 
 ```bash
-git clone [https://github.com/ColinBalfour/DroneVLA](https://github.com/ColinBalfour/DroneVLA)
+git clone https://github.com/ColinBalfour/DroneVLA
 cd DroneVLA
 git lfs install
 git lfs pull
